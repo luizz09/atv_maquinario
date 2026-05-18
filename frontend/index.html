@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./prog_cad.js"defer></script>
+    <title>Cadastro</title>
+</head>
+<body>
+    <h1>Programa para cadastrar maquinário</h1>
+    <br>
+    <form>
+        <label for="nome">Nome do maquinário:</label><br>
+        <input type="text" id="nome"><br><br>
+        <label for="marca">Marca:</label><br>
+        <input type="text" id="marca"><br><br>
+        <label for="porte">Marca:</label><br>
+        <select id="porte">
+            <option value="pequeno">Pequeno</option>
+            <option value="medio">Médio</option>
+            <option value="grande">Grande</option>
+        </select><br><br>
+        <label for="ano">Ano:</label><br>
+        <input type="text" id="ano"><br><br>
+        <label for="precoCusto">Preço de fábrica:</label><br>
+        <input type="text" id="precoCusto"><br><br>
+        <button id="btn_cadastrar">Cadastrar</button><br><br>
+    </form>
+    <div id="resposta"></div>
+</body>
+</html>

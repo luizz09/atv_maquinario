@@ -1,0 +1,39 @@
+body {
+    font-family: Tahoma, sans-serif;
+    font-size: 1.30rem;
+    color: #fff;
+    background-color: #c8e6c9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #000;
+}
+
+form {
+    background-color: #66bb6a;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+input, select {
+    background-color: #000;
+    color: #fff;
+    font-family: Tahoma, sans-serif;
+    font-size: 1.30rem;
+    border: none;
+    padding: 5px 8px;
+    width: 100%;
+}
+
+button {
+    font-family: Tahoma, sans-serif;
+    font-size: 1.30rem;
+    cursor: pointer;
+}
