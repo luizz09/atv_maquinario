@@ -26,7 +26,7 @@ const cadastrar = async(req, res)=>{
         res.status(200).json({message: 'Dados do maquinário cadastrados com sucesso!'})
     }catch(err){
         res.status(500).json({message: 'Erro ao cadastrar maquinário'})
-        console.log('Erro ao cadastrar maquinário', err)
+        console.error('Erro ao cadastrar maquinário', err)
     }
 }
 
